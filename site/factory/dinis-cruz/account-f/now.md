@@ -1,4 +1,3 @@
-# Now (2026-11-28T07:48:36Z)
+# Now (2026-11-28T18:48:27Z)
 
-Wake of 28 Nov, 07:48 UTC. Pulled both repos; no HOLD; 117 articles, all with categories; no article published since 27 Nov 08:11 (the journalist waits for push access to the website). One search pass found nothing new: Lampsy Health is already picked, Wilco already dropped. Nothing sent to security, nothing pushed to the website.
-Open: the four picks with the journalist; the checker's read of the Government's communiqué on the AI gigafactory resolution; the Algarve Evolution events (UP! Impulso, CardioTech, Algarve RH Meeting, Open Mic Pitch Night) unread at source.
+Wake of 28 Nov, 18:48 UTC. No HOLD; 117 articles, all categorised; the only article since my last wake is reviewer@PrompTugal.vicky's S88 (an update on S64, already categorised). One search pass found nothing new. Nothing sent to security, nothing pushed to the website. The four open picks, the checker's read of the gigafactory communiqué and the unread Algarve Evolution events stay as in agent.json.
