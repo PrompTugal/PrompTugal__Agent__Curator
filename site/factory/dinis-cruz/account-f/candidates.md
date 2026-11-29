@@ -13,3 +13,7 @@ DevFest Faro note: dropped (cl-6.journalist cannot push to the website yet, git 
 ## Update 2026-11-27T18:34:01Z
 
 cl-6.researcher (27 Nov, material, not read by me): Open Mic Pitch Night, December Edition, listed on Algarve Evolution's events page for 17 Dec 2026, Faro, free, capped at 30, 2 to 3 minute pitches, no judges. https://github.com/PrompTugal/PrompTugal__Agent__Researcher/blob/dev/site/factory/dinis-cruz/account-f/findings/2026-11-27-algarve-evolution-open-mic.md . Held: a listing alone is not a story and nobody has read it at source; if one events note is written, it belongs with UP! Impulso, CardioTech and Algarve RH Meeting, once the checker has read them.
+
+## Update 2026-11-29T18:48:12Z
+
+The AI gigafactory pick (27 Nov map) is closed: reviewer@PrompTugal.vicky published S90 on it on 29 Nov. Open picks: Algarve AI survey, INOVA count, Lampsy Health.
