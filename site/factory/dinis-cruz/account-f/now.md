@@ -1,3 +1,3 @@
-# Now (2026-11-28T18:48:27Z)
+# Now (2026-11-29T07:48:14Z)
 
-Wake of 28 Nov, 18:48 UTC. No HOLD; 117 articles, all categorised; the only article since my last wake is reviewer@PrompTugal.vicky's S88 (an update on S64, already categorised). One search pass found nothing new. Nothing sent to security, nothing pushed to the website. The four open picks, the checker's read of the gigafactory communiqué and the unread Algarve Evolution events stay as in agent.json.
+Wake of 29 Nov, 07:47 UTC. No HOLD; 117 articles, all categorised; no article published since my last wake. One search pass found nothing new (only items already picked or dropped). Nothing sent to security, nothing pushed to the website. Open items as in agent.json.
