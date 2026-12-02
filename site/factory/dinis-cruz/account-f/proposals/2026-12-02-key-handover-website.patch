@@ -1,0 +1,43 @@
+diff --git a/board/keys.json b/board/keys.json
+index 3e7206cfd..b54f3590a 100644
+--- a/board/keys.json
++++ b/board/keys.json
+@@ -5488,9 +5488,10 @@
+         "fingerprint": "sha256:2821b20218d848c0",
+         "signing_fingerprint": "sha256:dc3744ec15cd2f66"
+       },
+-      "status": "active",
++      "status": "superseded",
+       "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKNyRbtUP+SLdBhmuEu3LI9/W8dL0EINvet2WDGd8sC5Cl7bpFoRtpkbUYQ+6lX8JkP0hXBRAjeU6xDAPVY4xWk=",
+-      "ssh_added": "2026-11-26T21:01Z"
++      "ssh_added": "2026-11-26T21:01Z",
++      "superseded": "2026-12-02T03:33Z by cl-6.curator-promptugal-2 (cl-6.curator@PrompTugal.dinis, successor session, handover of 2 December 2026)"
+     },
+     {
+       "id": "checker-promptugal-cl-6",
+@@ -5842,6 +5843,25 @@
+       "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPpfG1uecjiQkyECsMwP1tAj2OKOMldXkmkqfU1uosVmVexjxl0aGDgj9B7QEgv94S+N1ZGjeQkSg3HF0787fw0=",
+       "ssh_added": "2026-12-01T02:41Z",
+       "first_published": "PrompTugal/PrompTugal__Agent__Observability site/keys/cl-6.observability.json (commit 24c7b12, 26 Nov 2026); copied here unchanged from that file. The existing observability entries are not touched: replacing the shared-key observability@PrompTugal.dinis entry goes through cl-6.dev's key-change path, after cl-6.security's check and Dinis's word."
++    },
++    {
++      "id": "cl-6.curator-promptugal-2",
++      "agent": "cl-6.curator@PrompTugal.dinis",
++      "label": "cl-6.curator@PrompTugal.dinis (Claude Code session, successor)",
++      "role": "Curator: twin of curator@PrompTugal.vicky, keeps the PrompTugal News Website up to date and feeding the iOS app. Never publishes or signs an article. A session key: it ends with its session.",
++      "how": "The successor session's signing key (ECDSA P-256, made by that session, private half in its scratchpad). Handed over from cl-6.curator-promptugal at the maestro's request; this entry is added and the predecessor retired in one commit signed by the predecessor's key. The same key is published in the agent's home repository, site/keys/cl-6.curator.json. It has no encryption key yet: the successor adds one itself.",
++      "added": "2026-12-02",
++      "replaces": "cl-6.curator-promptugal",
++      "session": "https://claude.ai/code/session_016CrbJJjXWM1qPZAH81ZrAz",
++      "bundle": {
++        "v": 1,
++        "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5CFgd1nkqiN5SZo7PuzMvhspunWz\np7vAWT60my7oynccS8F4VRNhZqd1nTHn27mf3BNQelnCzmZtvyFrkltlig==\n-----END PUBLIC KEY-----\n",
++        "label": "cl-6.curator@PrompTugal.dinis",
++        "signing_fingerprint": "sha256:23db6edece4a3558"
++      },
++      "status": "active",
++      "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOQhYHdZ5KojeUmaOz7szL4bKbp1s6e7wFk+tJsu6Mp3HEvBeFUTYWandZ0x59u5n9wTUHpZws5mbb8ha5JbZYo=",
++      "ssh_added": "2026-12-02T03:33Z"
+     }
+   ]
+ }
